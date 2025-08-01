@@ -19,11 +19,11 @@ export const logger = winston.createLogger({
       )
     }),
     new winston.transports.File({
-      filename: path.join(__dirname, '../../../logs/error.log'),
+      filename: '/app/logs/error.log',
       level: 'error'
     }),
     new winston.transports.File({
-      filename: path.join(__dirname, '../../../logs/combined.log')
+      filename: '/app/logs/combined.log'
     })
   ]
 });

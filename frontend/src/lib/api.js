@@ -56,4 +56,16 @@ export const api = {
     const { data } = await axiosInstance.put('/settings', settings);
     return data;
   },
+
+  testImmichConnection: async (config) => {
+    const { data } = await axiosInstance.post('/settings/test-immich', config);
+    return data;
+  },
+
+  loadMorePhotos: async (offset, limit = 100) => {
+    const { data } = await axiosInstance.get('/photos/scan/more', { 
+      params: { offset, limit } 
+    });
+    return data;
+  },
 };
